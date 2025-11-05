@@ -1,0 +1,17 @@
+@charset "UTF-8";
+.compact-table {
+  font-size: 0.85rem; /* smaller font */
+}
+
+.compact-table th,
+.compact-table td {
+  padding: 4px 6px !important; /* tighter spacing */
+}
+
+.compact-container {
+  font-size: 0.9rem;
+}
+
+.compact-container h6 {
+  font-size: 1rem;
+}

@@ -5,9 +5,21 @@ body {
     sans-serif;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
+  background-color: #f9f9f9;
 }
 
 code {
   font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
     monospace;
+}
+
+.accordion-button {
+  background-color: #0d6efd !important;
+  color: white !important;
+}
+.accordion-button:not(.collapsed) {
+  box-shadow: none;
+}
+.list-group-item:hover {
+  background-color: #e7f1ff;
 }

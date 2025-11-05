@@ -36,3 +36,19 @@
     transform: rotate(360deg);
   }
 }
+
+@media print {
+  body {
+    font-size: 0.8rem;
+  }
+  table {
+    border-collapse: collapse !important;
+  }
+  th, td {
+    padding: 4px !important;
+  }
+  .border-dark {
+    border: 1px solid #000 !important;
+  }
+}
+

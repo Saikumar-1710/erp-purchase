@@ -1,0 +1,35 @@
+@charset "UTF-8";
+.bill-container {
+  border: 2px solid #000;      /* Outer border */
+  padding: 20px;
+  font-size: 13px;
+}
+
+.bill-table {
+  border: 1px solid #000;
+  font-size: 12px;
+}
+
+.bill-table th,
+.bill-table td {
+  border: 1px solid #000 !important;
+  padding: 4px 8px;
+  vertical-align: middle;
+}
+
+.bill-table th {
+  background-color: #f8f9fa;
+  text-align: center;
+}
+
+.table-light {
+  background-color: #f4f6f8 !important;
+}
+
+@media print {
+  .btn, .toolbar, .navbar, .d-flex { display: none !important; }
+  body {
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
+}
